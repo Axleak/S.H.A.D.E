@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>S.H.A.D.E | Project Detail</title>
+    <link rel="icon" type="image/png" href="The HACKED.png">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="The HACKED.png" alt="The HACKED Drone logo" width="150">
+        </div>
+        <div class="nav-carousel" data-nav-carousel data-position="start">
+            <button class="nav-arrow nav-arrow--previous" type="button" aria-label="Previous navigation links" hidden>&#8249;</button>
+            <div class="nav-viewport">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="detail.html">Project Detail</a></li>
+                    <li><a href="back.html">Background</a></li>
+                    <li><a href="desc.html">Problem Description</a></li>
+                    <li><a href="proto.html">Prototype</a></li>
+                    <li><a href="impli.html">Implementation Plan</a></li>
+                    <li><a href="cost.html">Cost Analysis</a></li>
+                    <li><a href="other.html">Other considerations</a></li>
+                    <li><a href="rec.html">Recommendations</a></li>
+                    <li><a href="ref.html">References</a></li>
+                    <li><a href="sup.html">Supporting Documents</a></li>
+                    <li><a href="group.html">Group Information</a></li>
+                </ul>
+            </div>
+            <button class="nav-arrow nav-arrow--next" type="button" aria-label="More navigation links">&#8250;</button>
+        </div>
+    </nav>
+    <header class="header">
+        <p class="title">Project Detail</p>
+        <p class="subtitle">Section 1: context, audience, selected project and needs statement.</p>
+    </header>
+    <main id="main-content">
+        <section class="section6">
+            <h1 class="heading">Overview</h1>
+            <p class="content">This page gives the minimum background a reader needs before the design, prototype and implementation sections.</p>
+        </section>
+        <section class="section1">
+            <h1 class="heading">1. Project details</h1>
+            <p class="subheading">Background and introduction</p>
+            <p class="content">Hanoi consistently faces severe air-quality challenges and frequently ranks among the most polluted cities in the world (Pratt et al., 2024). S.H.A.D.E is a student design proposal for using drones to identify localised fine-dust hotspots and share the findings with the authorities who must respond.</p>
+        </section>
+        <section class="section2">
+            <h2 class="heading">What the audience already knows</h2>
+            <p class="content">The audience comprises university assessors and municipal environmental stakeholders. They already understand the baseline severity of Hanoi’s air pollution: chronic PM2.5 and PM10 spikes driven by rapid construction, uncovered material-hauling trucks and winter temperature inversions. They also know basic quadcopter mechanics, general air-quality sensor principles and the five stages of Design Thinking. The report therefore avoids defining basic terms and moves directly to a specific engineering problem.</p>
+        </section>
+        <section class="section3">
+            <h2 class="heading">What the audience wants demonstrated</h2>
+            <p class="content">Evaluators need to see a drone engineered for Hanoi’s regulatory, physical and social constraints rather than a generic test environment.</p>
+            <ul class="content">
+                <li><strong>Vietnamese UAV rules.</strong> Decree 288/2025/ND-CP classifies drones by take-off weight (Category 1 under 0.25 kg; Category 2 from 0.25 kg to under 2 kg), requires aircraft registration and flight permits from the competent authority, and restricts flights over prohibited areas such as sensitive government and military sites and airport corridors (Government of Vietnam, 2025).</li>
+                <li><strong>Local policy.</strong> Hanoi People’s Committee Plan 400/KH-UBND (15 October 2026) requires large construction sites to monitor dust with sensors, cameras or AI, which creates a clear role for independent aerial verification (VietnamPlus, 2026).</li>
+                <li><strong>Aerodynamic and hardware trade-offs.</strong> Propeller downwash disperses dust and distorts readings unless the air intake is isolated above the rotor plane, and sensor weight must be balanced against battery flight time.</li>
+                <li><strong>Public safety and privacy.</strong> Operating near cranes, overhead power lines and homes requires strict geofencing, return-to-home fail-safes and privacy-safe data handling.</li>
+            </ul>
+        </section>
+        <section class="section4">
+            <h2 class="heading">What readers need to know</h2>
+            <p class="content">The report presents the evidence, architecture and feasibility findings needed to judge whether the system could work in Hanoi:</p>
+            <ul class="content">
+                <li><strong>The monitoring gap:</strong> why fixed stations and manual inspections miss elevated, shifting or short-lived dust plumes, and how three-dimensional drone profiling closes that blind spot.</li>
+                <li><strong>System architecture and workflow:</strong> a sub-2 kg quadcopter with a top-mounted snorkel intake, a laser-scattering PM2.5/PM10 sensor, automated patrol routes and a real-time hotspot alert pipeline for site managers and inspectors.</li>
+                <li><strong>Prototype and feasibility:</strong> a low-fidelity prototype, proposed validation targets (downwash error, alert latency, area covered per battery cycle), estimated unit costs and a shared-fleet model in which licensed municipal or inspection teams manage permits across several sites.</li>
+                <li><strong>Limitations and next steps:</strong> rain and high-wind grounding, battery-swap turnaround and central no-fly zones, with a phased pilot starting in high-construction districts such as Đông Anh and Nam Từ Liêm.</li>
+            </ul>
+        </section>
+        <section class="section5">
+            <h2 class="heading">Context and importance</h2>
+            <p class="content">Hanoi suffers from severe air pollution driven by scattered, temporary sources (open burning, waste incineration and construction dust) that fixed ground stations miss, preventing timely government action to protect citizens.</p>
+        </section>
+        <section class="section6">
+            <h2 class="heading">Selected project and needs statement</h2>
+            <p class="content">The team selected an autonomous drone (UAV) monitoring system that detects localised pollution hotspots in real time and sends actionable data directly to Hanoi authorities.</p>
+            <p class="content"><strong>Needs statement:</strong> Hanoi authorities need a rapid, mobile way to detect dispersed pollution sources so they can enforce regulations and improve air quality for citizens.</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>TheHACK(E)D@copyright<br>All rights reserved.</p>
+        <p>Expected Contact: <a href="mailto:thehack(e)d@gmail.com">thehack(e)d@gmail.com</a></p>
+    </footer>
+</body>
+</html>
