@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>S.H.A.D.E | Project Details</title>
+    <link rel="icon" type="image/png" href="../images/The-HACKED.png">
+    <link rel="stylesheet" href="../stylesheet.css">
+    <script src="../javascript.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../images/The-HACKED.png" alt="The HACKED Drone logo" width="150">
+        </div>
+        <div class="nav-carousel" data-nav-carousel data-position="start">
+            <button class="nav-arrow nav-arrow--previous" type="button" aria-label="Previous navigation links" hidden>&#8249;</button>
+            <div class="nav-viewport">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="detail.html">Project Detail</a></li>
+                    <li><a href="back.html">Background</a></li>
+                    <li><a href="desc.html">Problem Description</a></li>
+                    <li><a href="proto.html">Prototype</a></li>
+                    <li><a href="impli.html">Implementation Plan</a></li>
+                    <li><a href="cost.html">Cost Analysis</a></li>
+                    <li><a href="other.html">Other considerations</a></li>
+                    <li><a href="rec.html">Recommendations</a></li>
+                    <li><a href="ref.html">References</a></li>
+                    <li><a href="sup.html">Supporting Documents</a></li>
+                    <li><a href="group.html">Group Information</a></li>
+                </ul>
+            </div>
+            <button class="nav-arrow nav-arrow--next" type="button" aria-label="More navigation links">&#8250;</button>
+        </div>
+    </nav>
+    <header class="header">
+        <p class="title">Project Details</p>
+        <p class="subtitle">Project context, real-world Hanoi constraints, key deliverables, and the selected autonomous UAV hotspot-detection system.</p>
+    </header>
+    <main id="main-content">
+        <section class="section1">
+            <h1 class="heading">1. Project details</h1>
+            <p class="subheading">Background and introduction</p>
+            <p class="content">Hanoi consistently faces severe air quality challenges, frequently ranking among the most polluted cities in the world (IQAir, 2025). While the municipality has expanded its fixed monitoring network with rapid-response air quality sensors and tightened enforcement under recent construction dust directives (Hanoi People’s Committee, 2026; VietnamPlus, 2026), static ground stations and manual site inspections still struggle to capture transient emission spikes across rapidly shifting urban zones. To bridge this enforcement and spatial-coverage gap, autonomous unmanned aerial vehicles (UAVs) equipped with edge AI and atmospheric sensors offer a targeted, mobile solution for detecting localized particulate plumes, tracking uncovered material-hauling trucks, and pinpointing uncompliant construction sites in real time(Villa et al., 2016).</p>
+            
+        </section>
+        <section class="section2">
+            <h2 class="heading">Already-known knowledge</h2>
+            <p class="content">Our audience ( You ) — comprising university assessors and municipal environmental stakeholders—already understand the baseline severity of Hanoi’s air pollution and the fundamentals of drone technology. Specifically, you know that Hanoi experiences chronic 〖"PM" 〗_2.5 and 〖"PM" 〗_10 spikes driven by rapid urban construction, uncovered material-hauling trucks, and winter temperature inversions. You also understand basic quadcopter mechanics, general air-quality sensor principles, and the five standard stages of the Design Thinking framework. Therefore, our report avoids spending excessive space defining basic pollution terms or explaining how drones fly; instead, it briefly summarizes Hanoi’s baseline context and pivots directly to our specific engineering problem.</p>
+        </section>
+        <section class="section3">
+            <h2 class="heading">Further demonstrations</h2>
+            <p class="content">Our drone solution is engineered for Hanoi’s real-world regulatory, physical, and social constraints rather than a generic test environment. Specifically, we show that we understand:</p>
+            <ul class="content">
+                <li><strong>Vietnamese UAV rules:</strong>Under decree 288/2025/ND-CP classifies drones by take-off weight (Category 1 under 0.25 kg; Category 2 from 0.25 kg to under 2 kg), requires aircraft registration and flight permits from the competent authority, and restricts flights over prohibited areas such as sensitive government and military sites and airport corridors (Government of Vietnam, 2025).</li>
+                <li><strong>Local policy:</strong> Hanoi People’s Committee Plan 400/KH-UBND (15 October 2026) requires large construction sites to monitor dust with sensors, cameras or AI, which creates a clear role for independent aerial verification (VietnamPlus, 2026).</li>
+                <li><strong>Aerodynamic and hardware trade-offs:</strong> Propeller downwash disperses dust and distorts readings unless the air intake is isolated above the rotor plane, and sensor weight must be balanced against battery flight time.</li>
+                <li><strong>Public safety and privacy:</strong> Operating near cranes, overhead power lines and homes requires strict geofencing, return-to-home fail-safes and privacy-safe data handling.</li>
+            </ul>
+        </section>
+        <section class="section4">
+            <h2 class="heading">What you need to know</h2>
+            <p class="content">Our readers ( You ) need to know the concrete evidence, technical architecture, and feasibility findings produced by our team to prove that our system works and can be deployed in Hanoi. Specifically, our report delivers:</p>
+            <ul class="content">
+                <li><strong>The monitoring gap: </strong>Demonstrates why fixed perimeter poles and manual inspections miss elevated, shifting, or short-lived dust plumes—and how 3D vertical and horizontal drone profiling closes that blind spot.</li>
+                <li><strong>System architecture and workflow: </strong>Our selected sub-2" kg"  quadcopter setup, top-mounted snorkel intake design, laser-scattering 〖"PM" 〗_2.5/〖"PM" 〗_10 sensor configuration, automated patrol routes, and real-time hotspot alert pipeline for site managers and inspectors.</li>
+                <li><strong>Prototype and feasibility: </strong>Empirical test results (reduced downwash measurement error, alert transmission latency, and site area covered per battery cycle), estimated unit costs, and a shared-fleet operating model where licensed municipal or inspection teams manage permits across multiple suburban construction sites.</li>
+                <li><strong>Limitations and next steps: </strong>Honest operational limits—including rain or high-wind grounding, battery swap turnaround, and central no-fly zone restrictions—paired with a phased pilot roadmap starting in high-construction suburban districts such as Đông Anh and Nam Từ Liêm.</li>
+            </ul>
+        </section>
+        <section class="section5">
+            <h2 class="heading">Context and importance</h2>
+            <p class="content">Hanoi suffers from severe air pollution driven by scattered, transient, and hyper-localized sources—such as unregulated construction dust, uncovered material-hauling trucks, illegal waste incineration, and seasonal agricultural open burning. In 2025 alone, the city’s annual average PM2.5 concentration reached 48.5 μg/m³, exceeding national air quality thresholds (QCVN 05:2023/BTNMT) on roughly one-third of all days.</p>
+            <p class="content">While municipal authorities have expanded their fixed monitoring network and deployed rapid-response ground sensors across the capital, stationary ground stations only measure ambient conditions at isolated, fixed coordinates. Because localized dust and smoke plumes disperse rapidly or travel vertically above street-level sensors, fixed perimeter poles and manual site inspections routinely miss short-lived violations before inspectors can arrive. Closing this spatial and temporal blind spot is critical: without real-time, verifiable evidence pinpointing exact emission hotspots, authorities cannot enforce environmental directives, suspend non-compliant construction activities, or intervene rapidly enough to protect public health during acute pollution episodes.</p>
+            <figure class="figure">
+                <img src="../images/pollution-example.jpg" alt="Air pollution in Hanoi" width="720" height="540" loading="lazy">
+            </figure>
+        </section>
+        <section class="section6">
+            <h2 class="heading">Project selection</h2>
+            <p class="content">The team selected an autonomous drone (UAV) monitoring system that detects localised pollution hotspots in real time and sends actionable data directly to Hanoi authorities.</p>
+            <h2 class="heading">The needs statement</h2>
+            <p class="content">Hanoi authorities need a rapid, mobile way to detect dispersed pollution sources so they can enforce regulations and improve air quality for citizens.</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>TheHACK(E)D@copyright<br>All rights reserved.</p>
+        <p>Expected Contact: <a href="mailto:thehack(e)d@gmail.com">thehack(e)d@gmail.com</a></p>
+    </footer>
+</body>
+</html>
