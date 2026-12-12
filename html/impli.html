@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>S.H.A.D.E | Implementation</title>
+    <link rel="icon" type="image/png" href="../images/The-HACKED.png">
+    <link rel="stylesheet" href="../stylesheet.css">
+    <script src="../javascript.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../images/The-HACKED.png" alt="The HACKED Drone logo" width="150">
+        </div>
+        <div class="nav-carousel" data-nav-carousel data-position="start">
+            <button class="nav-arrow nav-arrow--previous" type="button" aria-label="Previous navigation links" hidden>&#8249;</button>
+            <div class="nav-viewport">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="detail.html">Project Detail</a></li>
+                    <li><a href="back.html">Background</a></li>
+                    <li><a href="desc.html">Problem Description</a></li>
+                    <li><a href="proto.html">Prototype</a></li>
+                    <li><a href="impli.html">Implementation Plan</a></li>
+                    <li><a href="cost.html">Cost Analysis</a></li>
+                    <li><a href="other.html">Other considerations</a></li>
+                    <li><a href="rec.html">Recommendations</a></li>
+                    <li><a href="ref.html">References</a></li>
+                    <li><a href="sup.html">Supporting Documents</a></li>
+                    <li><a href="group.html">Group Information</a></li>
+                </ul>
+            </div>
+            <button class="nav-arrow nav-arrow--next" type="button" aria-label="More navigation links">&#8250;</button>
+        </div>
+    </nav>
+    <header class="header">
+        <p class="title">Implementation</p>
+        <p class="subtitle">A permitted pilot gives authorities a way to test and refine the proposal before deciding whether to expand and maintain the service.</p>
+    </header>
+    <main id="main-content">
+        <section class="section1">
+            <h1 class="heading">5. Implementation plan</h1>
+            <p class="subheading">How will your solution be constructed and how will the community be trained in its construction and use?
+            <p class="content">During the preparation of the project announcement, 5 drones will be tested first then after announcement, 10 drones will be in operation.<br>
+                Since we priorities in staff are already experienced important operation in this process like knowing how to fly the drone, have a good IT background, who worked in an office and are used to writing reports, ..etc. And the program will be simple to use and easy to learn.<br>
+                The demo of the staff’s working space is at <a href="https://axleak.github.io/drone-controlpanel/#/lobby" target="_blank">https://axleak.github.io/drone-controlpanel/#/lobby</a>.
+            </p>
+        </section>
+        <section class="section2">
+            <h2 class="heading">Images of the demo control panels:</h2>
+            <div class="detailed-design-row">
+                <figure class="figure" style="padding: 20px; border: 1px solid rgba(30, 58, 45, 0.28);">
+                    <img src="../images/fig-operator-panel.png" alt="Screenshot of the operator panel with drone status and controls" width="320" height="163" loading="lazy">
+                    <figcaption>Figure 9. The operator control panel</figcaption>
+                </figure>
+                <figure class="figure" style="padding: 20px; border: 1px solid rgba(30, 58, 45, 0.28);">
+                    <img src="../images/fig-monitor-panel.png" alt="Screenshot of the monitor panel with drone status and controls" width="320" height="160" loading="lazy">
+                    <figcaption>Figure 10. The monitor control panel</figcaption>
+                </figure>
+                <figure class="figure" style="padding: 20px; border: 1px solid rgba(30, 58, 45, 0.28);">
+                    <img src="../images/fig-continuous-monitor-panel.png" alt="Screenshot of the continuous monitor panel with drone status and controls" width="320" height="162" loading="lazy">
+                    <figcaption>Figure 11. The continuous monitor control panel</figcaption>
+                </figure>
+                <figure class="figure" style="padding: 20px; border: 1px solid rgba(30, 58, 45, 0.28);">
+                    <img src="../images/fig-admin-panel.png" alt="Screenshot of the admin panel with drone status and controls" width="320" height="162" loading="lazy">
+                    <figcaption>Figure 12. The admin control panel</figcaption>
+                </figure>
+            </div>
+            <p class="content">To access please enter these usernames and passwords to try the demo</p>
+            <div class="table-scroll" style="max-width: 560px;">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">Username</th>
+                        <th scope="col">Password</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>operator-tom</td>
+                        <td>op123</td>
+                    </tr>
+                    <tr>
+                        <td>monitor-adam</td>
+                        <td>mo-123</td>
+                    </tr>
+                    <tr>
+                        <td>admin-john</td>
+                        <td>ad-123</td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+        </section>
+        <section class="section3">
+            <h2 class="heading">How will our solution be constructed and how will the staff and government workers be trained in its construction and use?</h2>
+            <p class="content">The government will announce the drone's debut, gather citizen comments and discuss with staffs and government officials to personalize flight zones, followed by a pilot launch where authorities manage daily patrols and routine maintenance. And the government and our own team of staffs will work together to operate and manage everything, a team of manufacture and maintenance will also be split into 2 teams: the government and our own staffs to ensure data integrity and verify that there are no gatekeeping or bribery, and lastly our research team, we will manage the staff that also do the same jobs as the workers sent by the government, but these workers are paid using investors money, and we are also the team that troubleshoot and improve the project.</p>
+        </section>
+        <section class="section4">
+            <h2 class="heading">How will the design be evaluated?</h2>
+            <p class="content">The Hanoi dust-monitoring drone design is evaluated across three Design Thinking pillars and a three-phase testing rollout:</p>
+            <ul class="content">
+                <li><strong>Technical Feasibility & Safety:</strong> Validate PM2.5 sensor accuracy against certified ground stations (error up to 15%, correlation at least 0.85) with compensation for rotor downwash and Hanoi’s high humidity, aligned with standard fine particulate sensor performance benchmarks (Duvall et al., 2021). Verify 20–25minute flight endurance, heat and wind resilience, obstacle avoidance, and 100% airspace geofence compliance.</li>
+                <li><strong>Stakeholder Desirability:</strong> Measure how quickly site managers trigger dust-control actions after receiving an alert (target under 15 minutes), test dashboard usability (SUS score at least 75/100) (Bangor et al., 2009), and survey nearby residents on reduced dust complaints.</li>
+                <li><strong>Economic Viability:</strong> Compare total lifecycle costs against fixed monitoring towers (targeting at least 25% cost savings) and assess whether one remote operator can manage patrols across multiple sites.</li>
+                <li><strong>Phased Evaluation Process:</strong> Progress from lab airflow and humidity calibration (Phase 1) to a 2–4 week field pilot at active Hanoi construction sites (Phase 2), concluding with stakeholder interviews to refine alert thresholds and reporting (Phase 3).</li>
+            </ul>
+        </section>
+        <section class="section5">
+            <h2 class="heading">How will our project affect the future workings of you, our stakeholders or community?</h2>
+            <p class="content">Deploying an autonomous sensor-drone network shifts Hanoi’s air quality management from reactive, stationary monitoring to proactive, hyper-local intervention.</p>
+            <ul class="content">
+                <li><strong>Impact on the Client (Municipal Authorities & Urban Planners):</strong> Autonomous drones eliminate blind spots between fixed ground stations by pinpointing exact (PM2.5 and PM10) sources—such as unshielded construction sites and illegal waste burning—in real time. Geotagged telemetry automates compliance logging (Aurassure, 2026), allowing regulators to dispatch inspectors to verified hotspots and use long-term data to enforce Low-Emission Zones and urban zoning policies (VietnamPlus, 2026a).</li>
+                <li><strong>Impact on the Community (Residents & Outdoor Workers):</strong> Street-level air quality alerts help daily commuters, vulnerable groups, and outdoor workers avoid active dust plumes and take timely precautions (VOVWorld, 2026). Stricter contractor dust control and transparent neighborhood reporting also lower chronic respiratory risks over time.</li>
+            </ul>
+        </section>
+        <section class="section6">
+            <h2 class="heading">How can you, our stakeholders or community take ownership of the project?</h2>
+            <p class="content">The government will own and operate the drone fleet, while residents co-own the initiative by flagging hotspots through a public reporting app and using mobile platforms to check real-time pollution maps and receive local warnings (VietNamNet, 2020b; VOVWorld, 2026).</p>
+        </section>
+        <section class="section7">
+            <h2 class="heading">How will the solution be repaired if something goes wrong?</h2>
+            <div class="detailed-design-row">
+                <p class="content">Operators will follow a standard troubleshooting protocol using spare modular parts (sensors, propellers, batteries) kept at district hubs, while complex hardware or software failures will be serviced by local drone tech partners under a maintenance contract. If the drone can not be fix soon there will be back up drones to replace the broken drone while being fix.</p>
+                <figure class="figure">
+                    <img src="../images/satelite.png" alt="Satellite view of Hanoi" width="720" height="540" loading="lazy">
+                    <figcaption>Figure 13. Satellite view of Hanoi.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>TheHACK(E)D@copyright<br>All rights reserved.</p>
+        <p>Expected Contact: <a href="mailto:thehack(e)d@gmail.com">thehack(e)d@gmail.com</a></p>
+    </footer>
+</body>
+</html>
